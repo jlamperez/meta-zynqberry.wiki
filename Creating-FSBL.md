@@ -1,6 +1,4 @@
 
-# Creating a FSBL
-
 * Go to **File-> New-> Application Project**
 * The next screen will show up:
 
