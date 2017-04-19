@@ -1,5 +1,5 @@
 * Once we have created FSBL we are ready to create the boot.bin.
-* In XSDK, we click in the FSBL proyect we have created (in the root) and we go to Xilinx Tools-> Create Boot Image, this window will show up:
+* In XSDK, we **click in the FSBL proyect** we have created (in the root) and we go to **Xilinx Tools-> Create Boot Image**, this window will show up:
 
 ![Open_create_boot_image](https://github.com/jlamperez/tuto_images/blob/master/images/Create_boot_image.png)
 
